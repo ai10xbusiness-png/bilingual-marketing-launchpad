@@ -1,6 +1,6 @@
 # Bilingual Marketing Launchpad | द्विभाषी मार्केटिंग लॉन्चपैड
 
-**English:** Try the free sample first. If it helps, get the full product on Gumroad or Payhip.
+**English:** Good product, but customers are not finding or understanding it in Hindi and English? Start with a free sample, see if it helps, then get the full product on Gumroad, Payhip, or Ballwool (https://ballwool.com/shops/ROOMREWRITE). If it helps, get the full product on Gumroad or Payhip.
 
 **हिंदी:** पहले मुफ़्त सैंपल आज़माएँ। अगर वह उपयोगी लगे, तो पूरा प्रोडक्ट Gumroad या Payhip से लें।
 
