@@ -6,15 +6,18 @@
 
 ## Free Samples + Paid Links | मुफ़्त सैंपल + पेड लिंक
 
-| Product / प्रोडक्ट | Price / कीमत | Free sample / मुफ़्त सैंपल | Gumroad | Payhip |
-| --- | ---: | --- | --- | --- |
-| 10 Hours Back Workflow | $24 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-etsy-shop-fact-sheet.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/jvbxni) | [Buy on Payhip](https://payhip.com/b/cDdPI) |
-| Get Cited by AI | $39 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-ai-visibility-prompts.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/jtwjp) | [Buy on Payhip](https://payhip.com/b/2PNcS) |
-| ReplyFast Local | $29 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-replyfast-local.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/replyfast-local) | [Buy on Payhip](https://payhip.com/b/SsIQe) |
-| CreatorCash System | $34 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-creatorcash-hooks.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/kliqb) | [Buy on Payhip](https://payhip.com/b/VwfRU) |
-| RankForge AI | $49 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-rankforge-snapshot.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/rankforge-ai) | [Buy on Payhip](https://payhip.com/b/2Ssxb) |
-| AEOForge Pro | $59 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-aeoforge-pro.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/aeoforge-pro) | [Buy on Payhip](https://payhip.com/b/40rme) |
-| EtsyLaunch Pro | $39 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-etsylaunch-pro.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/etsylaunch-pro) | [Buy on Payhip](https://payhip.com/b/rT9EA) |
+| Product / प्रोडक्ट | What it does / क्या करता है | Price / कीमत | Free sample / मुफ़्त सैंपल | Gumroad | Payhip |
+| --- | --- | ---: | --- | --- | --- |
+| 10 Hours Back Workflow | Workflow system to save time on repetitive business tasks | $24 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/jvbxni) | [Buy on Payhip](https://payhip.com/b/cDdPI) |
+| Get Cited by AI | Helps your business get found and cited in AI answers | $39 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-ai-visibility-prompts.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/jtwjp) | [Buy on Payhip](https://payhip.com/b/2PNcS) |
+| ReplyFast Local | Fast, ready reply templates for local business customer messages | $29 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-replyfast-local.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/replyfast-local) | [Buy on Payhip](https://payhip.com/b/SsIQe) |
+| CreatorCash System | Content system to turn creator content into income | $34 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-creatorcash-hooks.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/kliqb) | [Buy on Payhip](https://payhip.com/b/VwfRU) |
+| RankForge AI | SEO content system to improve search rankings | $49 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-rankforge-snapshot.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/rankforge-ai) | [Buy on Payhip](https://payhip.com/b/2Ssxb) |
+| AEOForge Pro | Answer-engine optimization for visibility in AI search | $59 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-aeoforge-pro.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/aeoforge-pro) | [Buy on Payhip](https://payhip.com/b/40rme) |
+| EtsyLaunch Pro | Launch system for Etsy shop listings and sales | $39 | [Free sample](https://github.com/ai10xbusiness-png/ai10x-business-free-samples/blob/main/sample-etsylaunch-pro.md) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/etsylaunch-pro) | [Buy on Payhip](https://payhip.com/b/rT9EA) |
+| Brand Consistency Kit | Canva social content system for consistent branding for small teams | $34 | [Free samples](https://github.com/ai10xbusiness-png/ai10x-business-free-samples) | [Buy on Gumroad](https://ansariverse6.gumroad.com/l/brand-consistency-kit) | — | 
+| DukaanDesk | Digital shop management desk for small stores | 7-day free demo | [7-day free demo](https://ai10xbusiness-png.github.io/dukaandesk/) | — | — | 
+| GetPaidFast | Helps small businesses collect payments faster | $5/month Founder Launch | [Founder Launch](https://ai10xbusiness-png.github.io/getpaidfast/) | — | — |
 
 ## Stores | स्टोर
 
@@ -31,4 +34,6 @@
 
 > Honest note / ईमानदार नोट: No tool can guarantee sales, rankings, income, or AI mentions. / कोई भी टूल बिक्री, रैंकिंग, आय या AI में उल्लेख की गारंटी नहीं दे सकता।
 
-By AI10X Business.
+By AI10X Business. 
+
+Support: AI 10X Business — ai10xbusiness@gmail.com
